@@ -1,0 +1,54 @@
+﻿@model  AnimalHelthManagementSystem_Doc.Models.UserData
+@{
+    ViewBag.Title = "Registration";
+    Layout = "~/Views/Shared/_MasterLayoutPage.cshtml";
+}
+
+<center>
+    @using (Html.BeginForm("Login", "Home"))
+    {
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <table borger="1" backColor="Yellow">
+            <tr>
+                <td align="center" colspan="2">RegisterNow</td>
+            </tr>
+            <tr>
+                <td>@Html.LabelFor(m => m.personName)</td>
+                <td>@Html.TextBoxFor(m => m.personName)</td>
+            </tr>
+            <tr>
+                <td>@Html.LabelFor(m => m.email)</td>
+                <td>@Html.TextBoxFor(m => m.email)</td>
+            </tr>
+            <tr>
+                <td>@Html.LabelFor(m => m.mobile)</td>
+                <td>@Html.TextBoxFor(m => m.mobile)</td>
+            </tr>
+            <tr>
+                <td>@Html.LabelFor(m => m.pass)</td>
+                <td>@Html.TextBoxFor(m => m.pass)</td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="Submit" value="Registration" />&nbsp;&nbsp;
+                    <input type="Submit" value="Sign In" id="btnSignUp" />
+
+                </td>
+            </tr>
+        </table>
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+    }
+</center>
+
+
+

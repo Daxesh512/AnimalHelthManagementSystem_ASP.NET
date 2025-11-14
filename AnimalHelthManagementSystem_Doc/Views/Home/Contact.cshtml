@@ -1,0 +1,91 @@
+﻿@model  AnimalHelthManagementSystem_Doc.Models.FeedbackData
+@{
+    ViewBag.Title = "Contact";
+    Layout = "~/Views/Shared/_MasterLayoutPage.cshtml";
+}
+
+
+<section class="w3l-inner-banner-main">
+    <div class="about-inner editContent">
+        <div class="container">
+            <ul class="breadcrumbs-custom-path">
+                <li class="right-side propClone"><a href="#" class="editContent">Home <span class="fa fa-angle-right" aria-hidden="true"></span></a> <p></li>
+                <li class="active editContent">Contact</li>
+            </ul>
+        </div>
+    </div>
+</section>
+<!-- breadcrumbs //-->
+<section class="w3l-contact-info-main" id="contact">
+    <div class="contact-sec	editContent">
+        <div class="container">
+            <div class="main-titles-head text-center">
+                <h3 class="header-name editContent">
+                    Get in Touch
+                </h3>
+                <p class="tiltle-para editContent editContent"></p>
+            </div>
+            <div class="d-grid contact-view">
+                <div class="cont-details">
+                    <div class="cont-top">
+                        <div class="cont-left text-center">
+                            <span class="fa fa-phone text-primary"></span>
+                        </div>
+                        <div class="cont-right">
+                            <p class="para"><a href="#">+91 8585968596</a></p>
+                        </div>
+                    </div>
+                    <div class="cont-top margin-up">
+                        <div class="cont-left text-center">
+                            <span class="fa fa-envelope-o text-primary"></span>
+                        </div>
+                        <div class="cont-right">
+                            <p class="para"><a href="#" class="mail">anymalhealthcheckup123@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="cont-top margin-up">
+                        <div class="cont-left text-center">
+                            <span class="fa fa-map-marker text-primary"></span>
+                        </div>
+                        <div class="cont-right">
+                            <p class="para">
+                                Animal Health Checkup Center,
+                                <br> Ahemdabad City,<br>Main Branch, INDIA.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-iframe ">
+
+                </div>
+
+            </div>
+            <div class="map-content-9 mt-5">
+                <form action="" method="post">
+                    <div class="twice-two">
+                        <a class="form-control">@Html.LabelFor(m => m.name)</a>
+                        <a class="form-control">@Html.TextBoxFor(m => m.name)</a>
+                    </div>
+                    <div class="twice-two">
+                        <a class="form-control">@Html.LabelFor(m => m.email)</a>
+                        <a class="form-control">@Html.TextBoxFor(m => m.email)</a>
+                    </div>
+                    <div class="twice">
+                        <a class="form-control">@Html.LabelFor(m => m.subject)</a>
+                        <a class="form-control">@Html.TextBoxFor(m => m.subject)</a>
+                    </div>
+                    <div class="twice-two">
+                        <a class="form-control">@Html.LabelFor(m => m.messsage)</a>
+                        <a class="form-control">@Html.TextAreaFor(m => m.messsage)</a>
+                    </div>
+
+                    <div class="text-right">
+                        <input type="submit" class="btn btn-contact" value="Send" />
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+

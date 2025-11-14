@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="HelthCheckupDataModelStoreContainer" CdmEntityContainer="HelthCheckupDataEntities">
+    <EntitySetMapping Name="Admins">
+      <EntityTypeMapping TypeName="HelthCheckupDataModel.Admin">
+        <MappingFragment StoreEntitySet="Admin">
+          <ScalarProperty Name="userName" ColumnName="userName" />
+          <ScalarProperty Name="email" ColumnName="email" />
+          <ScalarProperty Name="pass" ColumnName="pass" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="AppointmentDatas">
+      <EntityTypeMapping TypeName="HelthCheckupDataModel.AppointmentData">
+        <MappingFragment StoreEntitySet="AppointmentData">
+          <ScalarProperty Name="personName" ColumnName="personName" />
+          <ScalarProperty Name="AppointmnetDate" ColumnName="AppointmnetDate" />
+          <ScalarProperty Name="AnimalCategory" ColumnName="AnimalCategory" />
+          <ScalarProperty Name="Phoneno" ColumnName="Phoneno" />
+          <ScalarProperty Name="email" ColumnName="email" />
+          <ScalarProperty Name="AnimalDescription" ColumnName="AnimalDescription" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="FeedbackDatas">
+      <EntityTypeMapping TypeName="HelthCheckupDataModel.FeedbackData">
+        <MappingFragment StoreEntitySet="FeedbackData">
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="email" ColumnName="email" />
+          <ScalarProperty Name="subject" ColumnName="subject" />
+          <ScalarProperty Name="messsage" ColumnName="messsage" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UserDatas">
+      <EntityTypeMapping TypeName="HelthCheckupDataModel.UserData">
+        <MappingFragment StoreEntitySet="UserData">
+          <ScalarProperty Name="personName" ColumnName="personName" />
+          <ScalarProperty Name="gender" ColumnName="gender" />
+          <ScalarProperty Name="email" ColumnName="email" />
+          <ScalarProperty Name="mobile" ColumnName="mobile" />
+          <ScalarProperty Name="pass" ColumnName="pass" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

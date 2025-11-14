@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="HelthCheckupDataModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'F:\ASP.NET\ANIMALHELTHMANAGEMENTSYSTEM_DOC\ANIMALHELTHMANAGEMENTSYSTEM_DOC\APP_DATA\HELTHCHECKUPDATA.MDF.dbo.Admin' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="Admin">
+    <Key>
+      <PropertyRef Name="userName" />
+      <PropertyRef Name="email" />
+      <PropertyRef Name="pass" />
+    </Key>
+    <Property Name="userName" Type="nvarchar" MaxLength="20" Nullable="false" />
+    <Property Name="email" Type="nvarchar" MaxLength="60" Nullable="false" />
+    <Property Name="pass" Type="nvarchar" MaxLength="20" Nullable="false" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'F:\ASP.NET\ANIMALHELTHMANAGEMENTSYSTEM_DOC\ANIMALHELTHMANAGEMENTSYSTEM_DOC\APP_DATA\HELTHCHECKUPDATA.MDF.dbo.AppointmentData' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="AppointmentData">
+    <Key>
+      <PropertyRef Name="personName" />
+      <PropertyRef Name="AppointmnetDate" />
+      <PropertyRef Name="AnimalCategory" />
+      <PropertyRef Name="Phoneno" />
+      <PropertyRef Name="email" />
+      <PropertyRef Name="AnimalDescription" />
+    </Key>
+    <Property Name="personName" Type="nvarchar" MaxLength="60" Nullable="false" />
+    <Property Name="AppointmnetDate" Type="datetime" Nullable="false" />
+    <Property Name="AnimalCategory" Type="nvarchar" MaxLength="40" Nullable="false" />
+    <Property Name="Phoneno" Type="numeric" Precision="18" Scale="0" Nullable="false" />
+    <Property Name="email" Type="nvarchar" MaxLength="60" Nullable="false" />
+    <Property Name="AnimalDescription" Type="nvarchar" MaxLength="100" Nullable="false" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'F:\ASP.NET\ANIMALHELTHMANAGEMENTSYSTEM_DOC\ANIMALHELTHMANAGEMENTSYSTEM_DOC\APP_DATA\HELTHCHECKUPDATA.MDF.dbo.FeedbackData' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="FeedbackData">
+    <Key>
+      <PropertyRef Name="name" />
+      <PropertyRef Name="email" />
+      <PropertyRef Name="subject" />
+      <PropertyRef Name="messsage" />
+    </Key>
+    <Property Name="name" Type="nvarchar" MaxLength="60" Nullable="false" />
+    <Property Name="email" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="subject" Type="nvarchar" MaxLength="30" Nullable="false" />
+    <Property Name="messsage" Type="nvarchar" MaxLength="100" Nullable="false" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'F:\ASP.NET\ANIMALHELTHMANAGEMENTSYSTEM_DOC\ANIMALHELTHMANAGEMENTSYSTEM_DOC\APP_DATA\HELTHCHECKUPDATA.MDF.dbo.UserData' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="UserData">
+    <Key>
+      <PropertyRef Name="personName" />
+      <PropertyRef Name="gender" />
+      <PropertyRef Name="email" />
+      <PropertyRef Name="mobile" />
+      <PropertyRef Name="pass" />
+    </Key>
+    <Property Name="personName" Type="nvarchar" MaxLength="60" Nullable="false" />
+    <Property Name="gender" Type="nvarchar" MaxLength="10" Nullable="false" />
+    <Property Name="email" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="mobile" Type="numeric" Precision="18" Scale="0" Nullable="false" />
+    <Property Name="pass" Type="nvarchar" MaxLength="20" Nullable="false" />
+  </EntityType>
+  <EntityContainer Name="HelthCheckupDataModelStoreContainer">
+    <EntitySet Name="Admin" EntityType="Self.Admin" store:Type="Tables" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+[Admin].[userName] AS [userName], 
+[Admin].[email] AS [email], 
+[Admin].[pass] AS [pass]
+FROM [dbo].[Admin] AS [Admin]</DefiningQuery>
+    </EntitySet>
+    <EntitySet Name="AppointmentData" EntityType="Self.AppointmentData" store:Type="Tables" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+[AppointmentData].[personName] AS [personName], 
+[AppointmentData].[AppointmnetDate] AS [AppointmnetDate], 
+[AppointmentData].[AnimalCategory] AS [AnimalCategory], 
+[AppointmentData].[Phoneno] AS [Phoneno], 
+[AppointmentData].[email] AS [email], 
+[AppointmentData].[AnimalDescription] AS [AnimalDescription]
+FROM [dbo].[AppointmentData] AS [AppointmentData]</DefiningQuery>
+    </EntitySet>
+    <EntitySet Name="FeedbackData" EntityType="Self.FeedbackData" store:Type="Tables" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+[FeedbackData].[name] AS [name], 
+[FeedbackData].[email] AS [email], 
+[FeedbackData].[subject] AS [subject], 
+[FeedbackData].[messsage] AS [messsage]
+FROM [dbo].[FeedbackData] AS [FeedbackData]</DefiningQuery>
+    </EntitySet>
+    <EntitySet Name="UserData" EntityType="Self.UserData" store:Type="Tables" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+[UserData].[personName] AS [personName], 
+[UserData].[gender] AS [gender], 
+[UserData].[email] AS [email], 
+[UserData].[mobile] AS [mobile], 
+[UserData].[pass] AS [pass]
+FROM [dbo].[UserData] AS [UserData]</DefiningQuery>
+    </EntitySet>
+  </EntityContainer>
+</Schema>

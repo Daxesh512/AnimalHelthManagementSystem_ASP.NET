@@ -1,0 +1,72 @@
+﻿@model  AnimalHelthManagementSystem_Doc.Models.AppointmentData
+@{
+    ViewBag.Title = "Appointment";
+    Layout = "~/Views/Shared/_MasterLayoutPage.cshtml";
+}
+
+<section class="w3l-clients">
+    <div class="main-w3">
+        <div class="container">
+            <div class="apply-grids-info ">
+                <div class="apply-gd-left ">
+                    <h3>Make an <span class="color-text editContent">Appointment</span></h3>
+                    <p class="para">Any+ Health Care Center.</p>
+                    <div class="apply-text">
+                        <div class="apply-sec-info">
+                            <h5><a href="#">Dog Health</a></h5>
+                            <p class="para">
+                                Tel: 02844 222414
+                            </p>
+                        </div>
+                        <div class="apply-sec-info">
+                            <h5><a href="#">Emergency Service</a></h5>
+                            <p class="para">
+                                Tel: 02844 222444
+                            </p>
+                        </div>
+                        <div class="apply-sec-info">
+                            <h5><a href="#">Nutrition Food</a></h5>
+                            <p class="para">
+                                Tel: 02844 424
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="apply-form p-sm-5 p-4">
+                    <form action="#" method="post">
+                        <div class="admission-form">
+                            <div class="form-group">
+                                <a class="form-control">@Html.LabelFor(m => m.personName)</a>
+                                <a class="form-control">@Html.TextBoxFor(m => m.personName)</a>
+                            </div>
+                            <div class="form-group">
+                                <a class="form-control">@Html.LabelFor(m => m.AppointmnetDate)</a>
+                                <a class="form-control">@Html.TextBoxFor(m => m.AppointmnetDate)</a>
+                            </div>
+                            <div class="form-group">
+                                <a class="form-control">@Html.LabelFor(m => m.Phoneno)</a>
+                                <a class="form-control">@Html.TextBoxFor(m => m.Phoneno)</a>
+                            </div>
+                            <div class="form-group">
+                                <a class="form-control">@Html.LabelFor(m => m.email)</a>
+                                <a class="form-control">@Html.TextBoxFor(m => m.email)</a>
+                            </div>
+                            <div class="form-group">
+                                <a class="form-control">@Html.LabelFor(m => m.AnimalDescription)</a>
+                                <a class="form-control">@Html.TextBoxFor(m => m.AnimalDescription)</a>
+                            </div>
+                        </div>
+                     
+                        <div class="text-right">
+                            <input type="submit" class="btn btn-primary submit action-button" value="Make Appointment" />
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+

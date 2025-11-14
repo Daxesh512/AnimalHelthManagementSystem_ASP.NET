@@ -1,0 +1,193 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link rel="stylesheet" href="~/Content/assets/css/style-starter.css" />
+    <link href="https://fonts.googleapis.com/css?family=Josefin+Slab:400,700,700i&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css?family=Poppins:400,700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans&display=swap" rel="stylesheet" />
+
+    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js"></script>
+    <script type="text/javascript">
+    $(document).ready(function () {
+
+      $('#btnAppointment').click(function (e)
+      {
+          location.href = '@Url.Content("~/Home/Login")';
+      });
+
+    });
+    </script>
+
+</head>
+<body>
+    <section class=" w3l-header-4 header-sticky">
+        <header class="absolute-top">
+            <div class="container">
+                <nav class="navbar navbar-expand-lg navbar-light">
+                    <h1>
+                        <a class="navbar-brand" href="index.html">
+                            <span class="fa fa-paw mr-2" aria-hidden="true"></span>
+                            Any+ Health
+                        </a>
+                    </h1>
+                    <button class="navbar-toggler bg-gradient collapsed" type="button" data-toggle="collapse"
+                            data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                        <span class="fa icon-expand fa-bars"></span>
+                        <span class="fa icon-close fa-times"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ml-auto">
+                            <li class="nav-item">
+                                <a class="nav-link">@Html.ActionLink("Homes", "Index", "Home")<span class="sr-only">(current)</span></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link">@Html.ActionLink("Abouts", "About", "Home")</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link">@Html.ActionLink("Gallerys", "Gallery", "Home")</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link">@Html.ActionLink("Services", "Services", "Home")</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link">@Html.ActionLink("Contact us", "Contact", "Home")</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link">@Html.ActionLink("Helps", "Help", "Home")</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link">@Html.ActionLink("Sign Up", "Registration", "Home")</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link">@Html.ActionLink("Sign In", "Login", "Home")</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link"><input type="Submit" class="btnAppointment" value="Appointmnet" id="btnAppointment" /></a>
+                            </li>
+                        </ul>
+                    </div>
+            </div>
+
+            </nav>
+            </div>
+        </header>
+    </section>
+
+    <script src="~/Content/assets/js/jquery-3.3.1.min.js" type="text/javascript"></script> <!-- Common jquery plugin -->
+    <!--bootstrap working-->
+    <script src="~/Content/assets/js/bootstrap.min.js" type="text/javascript"></script>
+    <!-- //bootstrap working-->
+    <!-- disable body scroll which navbar is in active -->
+    <script type="text/javascript">
+        $(function () {
+            $('.navbar-toggler').click(function () {
+                $('body').toggleClass('noscroll');
+            })
+        });</script>
+    <!-- disable body scroll which navbar is in active -->
+
+    <section class="w3l-hero-headers-9">
+        <div class="slide header11" data-selector="header11">
+            <div class="container">
+                <div class="banner-text ">
+                    <h5 class=" ">
+                        Animal Health Center
+                        <br><strong>Special Care</strong>
+                    </h5>
+                    <p class=" "></p>
+                    <a href="#" class="btn logo-button top-margin">Know More</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div>
+        @RenderBody()
+    </div>
+    <section class="w3l-footer-29-main">
+        <div class="footer-29 py-5">
+            <div class="container py-lg-4">
+                <div class="row footer-top-29">
+                    <div class="col-lg-5 col-md-6 col-sm-12 footer-list-29 footer-1">
+                        <h2><a href="#" class=""><span class="fa fa-paw mr-2" aria-hidden="true"></span> Helth Center</a></h2>
+                        <p></p>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-5 footer-list-29 footer-3">
+                        <h6 class="footer-title-29">Get in Touch</h6>
+
+                        <div class="column2">
+                            <div class="href1">
+                                <span>E-mail:</span><a href="#">anyhealthcheckup123@gmail.com</a>
+                            </div>
+                            <div class="href2">
+                                <span>Phone:</span><a href="#">+(91) 9659859659</a>
+                            </div>
+                            <div>
+                                <p class="contact-para">
+                                    Animal helth Ceckup Center,
+                                    Ahemdabad City,India.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-7 footer-list-29 footer-4">
+                        <h6 class="footer-title-29">Newsletter </h6>
+                        <p>
+                            Enter your email and receive the latest news from us.
+                            We'll never share your email address
+                        </p>
+
+                        <form action="#" class="subscribe" method="post">
+                            <input type="email" name="email" placeholder="Your Email Address" required="">
+                            <button><span class="fa fa-envelope-o"></span></button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="bottom-copies text-center">
+            <div class="container">
+                <p class="copy-footer-29">© 2022 Anymal Health Center. All rights reserved | Developed by <a href="#">JK</a></p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- move top -->
+    <button onclick="topFunction()" id="movetop" title="Go to top">
+        <span class="fa fa-eject"></span>
+    </button>
+    <script type="text/javascript">
+        // When the user scrolls down 20px from the top of the document, show the button
+        window.onscroll = function () {
+            scrollFunction()
+        };
+
+        function scrollFunction() {
+            if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+                document.getElementById("movetop").style.display = "block";
+            } else {
+                document.getElementById("movetop").style.display = "none";
+            }
+        }
+
+        // When the user clicks on the button, scroll to the top of the document
+        function topFunction() {
+            document.body.scrollTop = 0;
+            document.documentElement.scrollTop = 0;
+        }
+    </script>
+
+
+
+
+
+</body>
+</html>
